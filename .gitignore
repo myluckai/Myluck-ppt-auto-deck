@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本机验收记录与本机私有词表（永不推送）
+reports/
+.private_denylist.txt
+
+# 运行产物
+output/
+out/
+tmp/
+*.log
+~$*
+.~lock.*
+
+# 音视频大文件
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
